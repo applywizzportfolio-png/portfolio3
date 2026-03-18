@@ -1,4 +1,4 @@
-import { GENERAL_INFO } from '@/lib/data';
+import { GENERAL_INFO, PROFILE } from '@/lib/data';
 import { GitFork, Star } from 'lucide-react';
 
 interface RepoStats {
@@ -8,7 +8,7 @@ interface RepoStats {
 
 const Footer = async () => {
     const repoStats = await fetch(
-        'https://api.github.com/repos/tajmirul/portfolio-2.0',
+        GENERAL_INFO.githubRepo ? GENERAL_INFO.githubRepo.replace('github.com/', 'api.github.com/repos/') : 'https://api.github.com/repos/Tajmirul/portfolio-2.0',
         {
             next: {
                 revalidate: 60 * 60, // 1 hour
@@ -32,11 +32,11 @@ const Footer = async () => {
 
                 <div className="">
                     <a
-                        href="https://github.com/Tajmirul/portfolio-2.0"
+                        href={GENERAL_INFO.githubRepo}
                         target="_blank"
                         className="leading-none text-muted-foreground hover:underline hover:text-white"
                     >
-                        Design & built by Tajmirul Islam
+                        Design & built by {PROFILE.fullName}
                         <div className="flex items-center justify-center gap-5 pt-1">
                             <span className="flex items-center gap-2">
                                 <Star size={18} /> {stargazers_count}

@@ -13,6 +13,7 @@ import Preloader from '../components/Preloader';
 import StickyEmail from './_components/StickyEmail';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import Script from 'next/script';
+import { PROFILE } from '@/lib/data';
 
 const antonFont = Anton({
     weight: '400',
@@ -29,8 +30,8 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata: Metadata = {
-    title: 'Portfolio - Tajmirul Islam',
-    description: 'Personal portfolio of Tajmirul Islam',
+    title: `Portfolio - ${PROFILE.fullName}`,
+    description: `Personal portfolio of ${PROFILE.fullName}`,
 };
 
 export default function RootLayout({

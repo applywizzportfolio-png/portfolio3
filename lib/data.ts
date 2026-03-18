@@ -1,6 +1,28 @@
 import { IProject } from '@/types';
 
+export const PROFILE = {
+    // AI_EDITABLE_START
+    name: "Tajmirul",
+    fullName: "Tajmirul Islam",
+    roleFrontend: "FRONTEND",
+    roleDeveloper: "DEVELOPER",
+    bio: "A creative Frontend Developer with 3+ years of experience in building high-performance, scalable, and responsive web solutions.",
+    stats: [
+        { value: "3+", label: "Years of Experience" },
+        { value: "7+", label: "Completed Projects" },
+        { value: "10K+", label: "Hours Worked" }
+    ],
+    aboutMeTitle: "I believe in a user centered design approach, ensuring that every project I work on is tailored to meet the specific needs of its users.",
+    aboutMeSubtitle: "This is me.",
+    aboutMeGreeting: "Hi, I'm Tajmirul.",
+    aboutMeText1: "I'm a frontend web developer dedicated to turning ideas into creative solutions. I specialize in creating seamless and intuitive user experiences.",
+    aboutMeText2: "My approach focuses on creating scalable, high-performing solutions tailored to both user needs and business objectives. By prioritizing performance, accessibility, and responsiveness, I strive to deliver experiences that not only engage users but also drive tangible results."
+    // AI_EDITABLE_END
+};
+
+
 export const GENERAL_INFO = {
+    // AI_EDITABLE_START
     email: 'tasmirolislam@gmail.com',
 
     emailSubject: "Let's collaborate on a project",
@@ -8,16 +30,21 @@ export const GENERAL_INFO = {
 
     oldPortfolio: 'https://www.legacy.me.toinfinite.dev',
     upworkProfile: 'https://www.upwork.com/freelancers/tajmirul',
+    githubRepo: 'https://github.com/Tajmirul/portfolio-2.0',
+    // AI_EDITABLE_END
 };
 
 export const SOCIAL_LINKS = [
+    // AI_EDITABLE_START
     { name: 'github', url: 'https://github.com/Tajmirul' },
     { name: 'linkedin', url: 'https://www.linkedin.com/in/tajmirul' },
     { name: 'facebook', url: 'https://www.facebook.com/tajmirul.2000' },
     { name: 'Old Version', url: GENERAL_INFO.oldPortfolio },
+    // AI_EDITABLE_END
 ];
 
 export const MY_STACK = {
+    // AI_EDITABLE_START
     frontend: [
         {
             name: 'JavaScript',
@@ -106,9 +133,11 @@ export const MY_STACK = {
             icon: '/logo/aws.png',
         },
     ],
+    // AI_EDITABLE_END
 };
 
 export const PROJECTS: IProject[] = [
+    // AI_EDITABLE_START
     {
         title: 'Electro EV',
         slug: 'electro-ev',
@@ -282,9 +311,11 @@ export const PROJECTS: IProject[] = [
             I developed a LinkSharing App as part of the Frontend Mentor challenge, utilizing React, Redux, and Tailwind CSS to create a responsive and feature-rich platform. The app allows users to share, save, and explore links, with a focus on intuitive design and smooth navigation. Advanced state management ensures efficient data handling for user interactions.`,
         role: ``,
     },
+    // AI_EDITABLE_END
 ];
 
 export const MY_EXPERIENCE = [
+    // AI_EDITABLE_START
     {
         title: 'Software Engineer (Frontend)',
         company: 'Strativ AB',
@@ -305,4 +336,5 @@ export const MY_EXPERIENCE = [
         company: 'Branex IT',
         duration: 'Jan 2022 - Oct 2022',
     },
+    // AI_EDITABLE_END
 ];
