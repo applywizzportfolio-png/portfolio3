@@ -1,7 +1,7 @@
 'use client';
 import ArrowAnimation from '@/components/ArrowAnimation';
 import Button from '@/components/Button';
-import { GENERAL_INFO, PROFILE } from '@/lib/data';
+import { GENERAL_INFO, PROFILE, STATS } from '@/lib/data';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
@@ -42,15 +42,11 @@ const Banner = () => {
             >
                 <div className="max-md:grow max-md:flex flex-col justify-center items-start max-w-[544px]">
                     <h1 className="banner-title slide-up-and-fade leading-[.95] text-6xl sm:text-[80px] font-anton">
-                        <span className="text-primary">{PROFILE.roleFrontend}</span>
-                        <br /> <span className="ml-4">{PROFILE.roleDeveloper}</span>
+                        <span className="text-primary">{PROFILE.bannerTitlePart1}</span>
+                        <br /> <span className="ml-4">{PROFILE.bannerTitlePart2}</span>
                     </h1>
                     <p className="banner-description slide-up-and-fade mt-6 text-lg text-muted-foreground">
-                        Hi! I&apos;m{' '}
-                        <span className="font-medium text-foreground">
-                            {PROFILE.name}
-                        </span>
-                        . {PROFILE.bio}
+                        {PROFILE.bannerDescription}
                     </p>
                     <Button
                         as="link"
@@ -65,7 +61,7 @@ const Banner = () => {
                 </div>
 
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
-                    {PROFILE.stats.map((stat, i) => (
+                    {STATS.map((stat, i) => (
                         <div key={i} className="slide-up-and-fade">
                             <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
                                 {stat.value}
